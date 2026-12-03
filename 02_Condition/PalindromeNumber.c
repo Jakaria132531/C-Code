@@ -1,5 +1,7 @@
 #include<stdio.h>
-int main(){
+//A palindromic number is a number that stays the same when its digits are reversed (such as 121, 1331, or 727).int 
+main(){
+
  int n,remainder,result=0,m;
  printf("enter a number._");
  scanf("%d",&n);

@@ -11,7 +11,7 @@ do
 } while (n>=10);
  first=n;
 
-printf("first=%d\nlast%d\n",first,last);
+printf("first=%d\nlast=%d\n",first,last);
 
 
 }

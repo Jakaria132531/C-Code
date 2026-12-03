@@ -30,7 +30,7 @@ int main(){
         sum+=*(ptr+i);
     }
     printf("sum is:%d",sum);
-    free(ptr); // free the allocated memory
+    free(ptr); // free/deallocate the allocated memory
     ptr=NULL; /* set the pointer null.this is Dangling pointer. after setting NULL, this ptr no longer dangling pointer.
     when we allocated the memory by malloc func, the malloc func returns the base address of the memory. after finishing our porgram or completing the program, 
     we free the memory from the heap, but the pointer ptr still contain the base address of the memory even after the memory get free. to make the pointer free from the base address, we use NULL.
