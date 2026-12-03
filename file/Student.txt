@@ -1,0 +1,6 @@
+Name        Age     Phone
+----        ----    ------
+
+jakaria hossen		21	3456723
+tamim ahmed		22	4567344
+badhon hossen		23	34567432
